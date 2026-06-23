@@ -72,5 +72,13 @@
 	<!-- ATT（App Tracking Transparency）許可ダイアログの説明文 -->
 	<key>NSUserTrackingUsageDescription</key>
 	<string>このアプリは、より関連性の高い広告を表示するために、あなたのアクティビティを追跡することがあります。</string>
+	<!-- 位置情報権限（病院検索用） -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>近くの病院を検索するために現在地を使用します。</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>近くの病院を検索するために現在地を使用します。</string>
+	<!-- Google Maps APIキー（.env の GOOGLE_MAPS_API_KEY と同じ値を設定してください） -->
+	<key>GOOGLE_MAPS_API_KEY</key>
+	<string></string>
 </dict>
 </plist>

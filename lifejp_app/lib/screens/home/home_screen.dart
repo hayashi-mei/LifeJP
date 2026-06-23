@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:lifejp_app/l10n/app_localizations.dart';
 import '../../constants/app_colors.dart';
+import '../../features/house_simulation/screens/house_simulation_screen.dart';
+import '../../features/car_simulation/screens/car_simulation_screen.dart';
 import '../salary/salary_screen.dart';
-import '../visa/visa_screen.dart';
+import '../visa/visa_list_screen.dart';
 import '../hospital/hospital_screen.dart';
 import '../../widgets/ad_banner_widget.dart';
 import '../language/language_screen.dart';
@@ -54,7 +56,7 @@ class HomeScreen extends StatelessWidget {
           ),
         ],
       ),
-      body: Padding(
+      body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
         child: Column(
           children: [
@@ -64,7 +66,7 @@ class HomeScreen extends StatelessWidget {
               iconColor: AppColors.primary,
               title: l10n.visaChecker,
               subtitle: l10n.visaCheckerDesc,
-              destination: const VisaScreen(),
+              destination: const VisaListScreen(),
             ),
             const SizedBox(height: 12),
             _buildServiceCard(
@@ -83,6 +85,24 @@ class HomeScreen extends StatelessWidget {
               title: l10n.salaryCalculator,
               subtitle: l10n.salaryCalculatorDesc,
               destination: const SalaryScreen(),
+            ),
+            const SizedBox(height: 12),
+            _buildServiceCard(
+              context: context,
+              icon: Icons.home_work_outlined,
+              iconColor: const Color(0xFF2B6CB0),
+              title: l10n.houseSim,
+              subtitle: l10n.houseSimSub,
+              destination: const HouseSimulationScreen(),
+            ),
+            const SizedBox(height: 12),
+            _buildServiceCard(
+              context: context,
+              icon: Icons.directions_car_outlined,
+              iconColor: const Color(0xFF00838F),
+              title: l10n.carSim,
+              subtitle: l10n.carSimSub,
+              destination: const CarSimulationScreen(),
             ),
           ],
         ),
@@ -118,22 +138,25 @@ class HomeScreen extends StatelessWidget {
           border: Border.all(color: const Color(0xFFE5E4DF)),
         ),
         child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Icon(icon, color: iconColor, size: 28),
             const SizedBox(width: 14),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  title,
-                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
-                ),
-                const SizedBox(height: 2),
-                Text(
-                  subtitle,
-                  style: const TextStyle(fontSize: 12, color: Colors.grey),
-                ),
-              ],
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    title,
+                    style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    subtitle,
+                    style: const TextStyle(fontSize: 12, color: Colors.grey),
+                  ),
+                ],
+              ),
             ),
           ],
         ),

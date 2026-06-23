@@ -1,0 +1,941 @@
+[
+  {
+    "id": "gijutsu_jinbun_kokusai",
+    "nameJa": "技術・人文知識・国際業務",
+    "nameEn": "Engineer/Specialist in Humanities/International Services",
+    "nameMy": "Gijutsu/Jinbun/Kokusai Gyomu",
+    "category": "work",
+    "canWork": true,
+    "workNoteJa": "在留資格に基づく就労が可能です（フルタイム就労可）",
+    "workNoteEn": "Full-time work is permitted within the scope of your visa status",
+    "workNoteMy": "ဗီဇာအခြေအနေအတွင်း အချိန်ပြည့် အလုပ်လုပ်ခွင့်ရှိသည်",
+    "canSideJob": "permission_required",
+    "durationOptions": [
+      "1年",
+      "3年",
+      "5年"
+    ],
+    "faqsJa": [
+      {
+        "question": "転職した場合は入管に届出が必要ですか？",
+        "answer": "転職後は入管に「届出書」を提出する必要があります。退職から2週間以内の届出が求められます。"
+      },
+      {
+        "question": "在留期間更新はいつから申請できますか？",
+        "answer": "在留期間満了の3ヶ月前から申請可能です。早めの準備をおすすめします。"
+      },
+      {
+        "question": "資格外活動許可は必要ですか？",
+        "answer": "資格外活動（副業・アルバイト）を行う場合は、事前に入管への許可申請が必要です。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Do I need to notify immigration when changing jobs?",
+        "answer": "You must submit a notification form to immigration within 2 weeks of changing jobs."
+      },
+      {
+        "question": "When can I apply for visa renewal?",
+        "answer": "You can apply for renewal starting 3 months before your visa expires."
+      },
+      {
+        "question": "Do I need permission for activities outside my visa scope?",
+        "answer": "You need prior permission from immigration for any work outside your visa scope."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "အလုပ်ပြောင်းပါက ရွှေ့ပြောင်းရေးကို အကြောင်းကြားရမလား？",
+        "answer": "အလုပ်ပြောင်းပြီးနောက် ရွှေ့ပြောင်းရေးသို့ 2 ပတ်အတွင်း အကြောင်းကြားရမည်။"
+      },
+      {
+        "question": "ဗီဇာသက်တမ်းတိုးကို ဘယ်အချိန်ကတည်းက လျှောက်လို့ရမလဲ？",
+        "answer": "ဗီဇာသက်တမ်းကုန်မီ 3 လကတည်းက သက်တမ်းတိုးလျှောက်လို့ရသည်။"
+      },
+      {
+        "question": "ဗီဇာအပ်နှင်းအလုပ်အတွက် ခွင့်ပြုချက် လိုအပ်ပါသလား？",
+        "answer": "ဗီဇာအပ်နှင်းအလုပ်အတွက် ကြိုတင်ခွင့်ပြုချက် လိုအပ်သည်။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "在留カード",
+      "雇用契約書の写し",
+      "会社の登記事項証明書"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Residence Card",
+      "Copy of employment contract",
+      "Company registry certificate"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "အလုပ်ခန့်ထားမှု စာချုပ်ကူးယူမှု",
+      "ကုမ္ပဏီမှတ်ပုံတင်လက်မှတ်"
+    ],
+    "requiredDocsChangeJa": [
+      "在留資格変更許可申請書",
+      "パスポート",
+      "在留カード",
+      "新しい雇用契約書",
+      "学歴・職歴証明書"
+    ],
+    "requiredDocsChangeEn": [
+      "Application for Change of Status of Residence",
+      "Passport",
+      "Residence Card",
+      "New employment contract",
+      "Education/work history certificate"
+    ],
+    "requiredDocsChangeMy": [
+      "နေထိုင်ခွင့်အခြေအနေ ပြောင်းလဲလျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "အလုပ်ခန့်ထားမှု စာချုပ်အသစ်",
+      "ပညာရေး/အလုပ်သမိုင်း လက်မှတ်"
+    ]
+  },
+  {
+    "id": "gino_jisshu",
+    "nameJa": "技能実習",
+    "nameEn": "Technical Intern Training",
+    "nameMy": "Gino Jisshu",
+    "category": "work",
+    "canWork": true,
+    "workNoteJa": "実習計画に基づく就労のみ可能です",
+    "workNoteEn": "Work is limited to activities specified in the training plan",
+    "workNoteMy": "လေ့ကျင့်ရေးအစီအစဉ်အတွင်း သတ်မှတ်ထားသော အလုပ်သာ လုပ်ခွင့်ရှိသည်",
+    "canSideJob": "not_allowed",
+    "durationOptions": [
+      "1年",
+      "2年",
+      "3年",
+      "5年"
+    ],
+    "faqsJa": [
+      {
+        "question": "技能実習2号から3号への移行条件は？",
+        "answer": "技能検定合格や実習実施状況の報告など、所定の要件を満たす必要があります。"
+      },
+      {
+        "question": "実習中に転職はできますか？",
+        "answer": "原則として実習中の転職は認められません。やむを得ない場合は入管に相談してください。"
+      },
+      {
+        "question": "帰国後の再入国は可能ですか？",
+        "answer": "技能実習を修了して帰国後、再度入国する場合は別途在留資格の取得が必要です。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What are the requirements to move from TITP No.2 to No.3?",
+        "answer": "You must meet requirements such as passing the skills test and submitting progress reports."
+      },
+      {
+        "question": "Can I change employers during training?",
+        "answer": "Changing employers during training is generally not permitted. Consult immigration if unavoidable."
+      },
+      {
+        "question": "Can I re-enter Japan after returning home?",
+        "answer": "Re-entry after completing training requires obtaining a new visa status."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "Gino Jisshu 2 မှ 3 သို့ ကူးပြောင်းရန် လိုအပ်ချက်များက ဘာများလဲ？",
+        "answer": "ကျွမ်းကျင်မှုစာမေးပွဲ အောင်မြင်မှုနှင့် အစီရင်ခံစာများ လိုအပ်သည်။"
+      },
+      {
+        "question": "လေ့ကျင့်ရေးကာလ中 အလုပ်ပြောင်းလို့ရမလား？",
+        "answer": "လေ့ကျင့်ရေးကာလ中 အလုပ်ပြောင်းခြင်းကို ပုံမှန်အားဖြင့် ခွင့်မပြုပါ။"
+      },
+      {
+        "question": "နိုင်ငံသို့ ပြန်ပြီး ပြန်လာလို့ရမလား？",
+        "answer": "လေ့ကျင့်ရေးပြီးပြီး ပြန်လာရန် အခြားဗီဇာအခြေအနေ လိုအပ်သည်။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "在留カード",
+      "技能実習計画書",
+      "実習実施状況報告書"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Residence Card",
+      "Technical intern training plan",
+      "Training progress report"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "Gino Jisshu အစီအစဉ်",
+      "လေ့ကျင့်ရေးအခြေအနေ အစီရင်ခံစာ"
+    ],
+    "requiredDocsChangeJa": [],
+    "requiredDocsChangeEn": [],
+    "requiredDocsChangeMy": []
+  },
+  {
+    "id": "tokutei_gino",
+    "nameJa": "特定技能",
+    "nameEn": "Specified Skilled Worker",
+    "nameMy": "Tokutei Gino",
+    "category": "work",
+    "canWork": true,
+    "workNoteJa": "特定の産業分野での就労が可能です",
+    "workNoteEn": "Work is permitted in designated industry sectors",
+    "workNoteMy": "သတ်မှတ်ထားသော လုပ်ငန်းကဏ္ဍတွင် အလုပ်လုပ်ခွင့်ရှိသည်",
+    "canSideJob": "not_allowed",
+    "durationOptions": [
+      "1年",
+      "3年",
+      "5年"
+    ],
+    "faqsJa": [
+      {
+        "question": "特定技能1号と2号の違いは？",
+        "answer": "1号は技能実習修了者等が対象、2号は1号で5年以上の経験者が対象です。"
+      },
+      {
+        "question": "転職は同じ分野内で可能ですか？",
+        "answer": "同一分野内であれば転職可能ですが、新しい雇用契約書等の提出が必要です。"
+      },
+      {
+        "question": "家族を呼ぶことはできますか？",
+        "answer": "1号では家族の呼び寄せは原則不可、2号では条件を満たせば可能な場合があります。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What is the difference between Specified Skilled Worker No.1 and No.2?",
+        "answer": "No.1 is for TITP graduates etc.; No.2 requires 5+ years of experience in No.1."
+      },
+      {
+        "question": "Can I change jobs within the same sector?",
+        "answer": "Job changes within the same sector are allowed with a new employment contract."
+      },
+      {
+        "question": "Can I bring my family to Japan?",
+        "answer": "No.1 generally does not allow family members; No.2 may allow under certain conditions."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "Tokutei Gino 1 နဲ့ 2 ရဲ့ ကွာခြားချက်က ဘာလဲ？",
+        "answer": "1 သည် Gino Jisshu ပြီးသူများအတွက်၊ 2 သည် 1 တွင် 5 နှစ်အတွ 경험ရှိသူများအတွက် ဖြစ်သည်။"
+      },
+      {
+        "question": "တူညီသော 분야内で အလုပ်ပြောင်းလို့ရမလား？",
+        "answer": "တူညီသော 분야内で အလုပ်ပြောင်းလို့ရသော်လည်း စာချုပ်အသစ် လိုအပ်သည်။"
+      },
+      {
+        "question": "မိသားစုကို ခေါ်လို့ရမလား？",
+        "answer": "1 တွင် မိသားစုခေါ်ခြင်း မပြုလုပ်ရ၊ 2 တွင် 조건များနှင့် ခွင့်ပြုနိုင်သည်။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "在留カード",
+      "雇用契約書",
+      "特定技能評価試験の合格証明"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Residence Card",
+      "Employment contract",
+      "Specified skills test certificate"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "အလုပ်ခန့်ထားမှု စာချုပ်",
+      "Tokutei Gino စာမေးပွဲ အောင်မြင်မှု လက်မှတ်"
+    ],
+    "requiredDocsChangeJa": [
+      "在留資格変更許可申請書",
+      "パスポート",
+      "在留カード",
+      "雇用契約書",
+      "特定技能評価試験の合格証明"
+    ],
+    "requiredDocsChangeEn": [
+      "Application for Change of Status of Residence",
+      "Passport",
+      "Residence Card",
+      "Employment contract",
+      "Specified skills test certificate"
+    ],
+    "requiredDocsChangeMy": [
+      "နေထိုင်ခွင့်အခြေအနေ ပြောင်းလဲလျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "အလုပ်ခန့်ထားမှု စာချုပ်",
+      "Tokutei Gino စာမေးပွဲ အောင်မြင်မှု လက်မှတ်"
+    ]
+  },
+  {
+    "id": "ryugaku",
+    "nameJa": "留学",
+    "nameEn": "Student",
+    "nameMy": "Ryugaku",
+    "category": "activity",
+    "canWork": false,
+    "workNoteJa": "原則として就労は不可（資格外活動許可で週28時間まで可）",
+    "workNoteEn": "Work is generally not permitted (up to 28 hours/week with permission)",
+    "workNoteMy": "ပုံမှန်အားဖြင့် အလုပ်လုပ်ခွင့်မရှိ（ခွင့်ပြုချက်ဖြင့် တစ်ပတ်လျှင် 28 နာရီအထိ）",
+    "canSideJob": "permission_required",
+    "durationOptions": [
+      "6ヶ月",
+      "1年",
+      "2年",
+      "4年"
+    ],
+    "faqsJa": [
+      {
+        "question": "アルバイトには資格外活動許可が必要ですか？",
+        "answer": "はい。週28時間以内（長期休暇中は1日8時間まで）のアルバイトには資格外活動許可が必要です。"
+      },
+      {
+        "question": "卒業後に就労ビザに変更できますか？",
+        "answer": "卒業後、就労ビザ等への変更申請が可能です。内定通知書や雇用契約書が必要です。"
+      },
+      {
+        "question": "在留期間更新の条件は？",
+        "answer": "在学中であること、出席率・成績が基準を満たしていることなどが求められます。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Do I need permission for part-time work?",
+        "answer": "Yes. Part-time work up to 28 hours/week requires permission for activities outside visa scope."
+      },
+      {
+        "question": "Can I change to a work visa after graduation?",
+        "answer": "After graduation, you can apply to change to a work visa with a job offer and contract."
+      },
+      {
+        "question": "What are the requirements for visa renewal?",
+        "answer": "Requirements include enrollment, attendance rate, and academic performance meeting standards."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "အချိန်ပိုင်း အလုပ်အတွက် ခွင့်ပြုချက် လိုအပ်ပါသလား？",
+        "answer": "လိုအပ်ပါသည်။ တစ်ပတ်လျှင် 28 နာရီအထိ အလုပ်လုပ်ရန် ခွင့်ပြုချက် လိုအပ်သည်။"
+      },
+      {
+        "question": "ဘွဲ့ရပြီးနောက် အလုပ်ဗီဇာသို့ ပြောင်းလို့ရမလား？",
+        "answer": "ဘွဲ့ရပြီးနောက် အလုပ်ဗီဇာသို့ ပြောင်းလျှောက်လို့ရသည်။"
+      },
+      {
+        "question": "ဗီဇာသက်တမ်းတိုး လိုအပ်ချက်များက ဘာများလဲ？",
+        "answer": "ကျောင်းတက်နေမှု၊ တက်ရောက်နှုန်းနှင့် စာမေးပွဲရultats မှန်ကန်ရမည်။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "在留カード",
+      "在学証明書",
+      "成績証明書"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Residence Card",
+      "Certificate of enrollment",
+      "Academic transcript"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "ကျောင်းတက်မှု လက်မှတ်",
+      "စာမေးပွဲရultats"
+    ],
+    "requiredDocsChangeJa": [
+      "在留資格変更許可申請書",
+      "パスポート",
+      "在留カード",
+      "内定通知書",
+      "卒業見込証明書"
+    ],
+    "requiredDocsChangeEn": [
+      "Application for Change of Status of Residence",
+      "Passport",
+      "Residence Card",
+      "Job offer letter",
+      "Expected graduation certificate"
+    ],
+    "requiredDocsChangeMy": [
+      "နေထိုင်ခွင့်အခြေအနေ ပြောင်းလဲလျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "အလုပ်ကမ်းလှမ်းစာ",
+      "ဘွဲ့ရမည့် ခန့်မှန်းချက် လက်မှတ်"
+    ]
+  },
+  {
+    "id": "kazoku_taizai",
+    "nameJa": "家族滞在",
+    "nameEn": "Dependent",
+    "nameMy": "Kazoku Taizai",
+    "category": "status",
+    "canWork": false,
+    "workNoteJa": "原則就労不可（資格外活動許可で週28時間まで可）",
+    "workNoteEn": "Work is generally not permitted (up to 28 hours/week with permission)",
+    "workNoteMy": "ပုံမှန်အားဖြင့် အလုပ်လုပ်ခွင့်မရှိ（ခွင့်ပြုချက်ဖြင့် တစ်ပတ်လျှင် 28 နာရီအထိ）",
+    "canSideJob": "permission_required",
+    "durationOptions": [
+      "1年",
+      "3年",
+      "5年"
+    ],
+    "faqsJa": [
+      {
+        "question": "扶養者の在留資格が変わった場合はどうなりますか？",
+        "answer": "扶養者の在留資格が失効・変更された場合、家族滞在の在留資格も見直しが必要になる場合があります。"
+      },
+      {
+        "question": "資格外活動許可の申請方法は？",
+        "answer": "入管の窓口またはオンライン申請システムから「資格外活動許可申請書」を提出します。"
+      },
+      {
+        "question": "永住者の配偶者と家族滞在の違いは？",
+        "answer": "永住者の配偶者は就労制限がなく、家族滞在は原則就労不可（許可取得で28時間まで可）です。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What happens if the sponsor's visa status changes?",
+        "answer": "If the sponsor's visa expires or changes, your dependent status may need to be reviewed."
+      },
+      {
+        "question": "How do I apply for permission to work?",
+        "answer": "Submit the permission application at immigration or via the online application system."
+      },
+      {
+        "question": "What is the difference from spouse of permanent resident?",
+        "answer": "Spouse of permanent resident has no work restrictions; dependent status requires permission for part-time work."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "ထောက်ပံ့သူ၏ ဗီဇာအခြေအနေ ပြောင်းလျှင် ဘာဖြစ်မလဲ？",
+        "answer": "ထောက်ပံ့သူ၏ ဗီဇာအခြေအနေ ပြောင်းလျှင် Kazoku Taizai ကိုလည်း ပြန်လည်သ 검토ရနိုင်သည်။"
+      },
+      {
+        "question": "အလုပ်လုပ်ခွင့် လျှောက်ထားနည်း？",
+        "answer": "ရွှေ့ပြောင်းရေးသို့ ခွင့်ပြုလျှောက်လွှာ တင်သွင်းပါ။"
+      },
+      {
+        "question": "永住者配偶者နဲ့ Kazoku Taizai ရဲ့ ကွာခြားချက်？",
+        "answer": "永住者配偶者には အလုပ်ကန့်သတ်ချက်မရှိ、Kazoku Taizai သည် ခွင့်ပြုချက်ဖြင့် 28 နာရီအထိ။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "在留カード",
+      "扶養者の在留カード写し",
+      "住民票"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Residence Card",
+      "Copy of sponsor's residence card",
+      "Residence certificate"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "ထောက်ပံ့သူ Residence Card ကူးယူမှု",
+      "နေထိုင်သူစာရင်း"
+    ],
+    "requiredDocsChangeJa": [],
+    "requiredDocsChangeEn": [],
+    "requiredDocsChangeMy": []
+  },
+  {
+    "id": "eijusha",
+    "nameJa": "永住者",
+    "nameEn": "Permanent Resident",
+    "nameMy": "Eijusha",
+    "category": "status",
+    "canWork": true,
+    "workNoteJa": "就労の制限なし（どの職種でも就労可能）",
+    "workNoteEn": "No work restrictions (any occupation is permitted)",
+    "workNoteMy": "အလုပ်လုပ်ခွင့် ကန့်သတ်ချက်မရှိ（မည်သည့်အလုပ်မဆို လုပ်ခွင့်ရှိ）",
+    "canSideJob": "allowed",
+    "durationOptions": [
+      "7年",
+      "無期限"
+    ],
+    "faqsJa": [
+      {
+        "question": "永住許可の更新は必要ですか？",
+        "answer": "永住許可自体の更新は不要です。ただし在留カードの有効期限更新は必要です。"
+      },
+      {
+        "question": "長期間日本を離れると永住権は失効しますか？",
+        "answer": "1年以上の出国で再入国許可がない場合、永住権が失効する可能性があります。"
+      },
+      {
+        "question": "永住者でも在留カードの更新は必要ですか？",
+        "answer": "はい。在留カードの有効期限（7年ごと）の更新手続きが必要です。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Do I need to renew permanent residency?",
+        "answer": "Permanent residency itself does not need renewal, but your residence card must be renewed."
+      },
+      {
+        "question": "Will I lose permanent residency if I leave Japan for a long time?",
+        "answer": "Leaving Japan for over 1 year without a re-entry permit may result in losing permanent residency."
+      },
+      {
+        "question": "Do permanent residents need to renew their residence card?",
+        "answer": "Yes. You must renew your residence card every 7 years when it expires."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "永住許可 သက်တမ်းတိုး လိုအပ်ပါသလား？",
+        "answer": "永住許可自体는 သက်တမ်းတိုး မလိုအပ်သော်လည်း Residence Card ကို သက်တမ်းတိုးရမည်။"
+      },
+      {
+        "question": "日本から ကြာမြင့်စွာ ထွက်ခွာပါက 永住権 ဆုံးရှုံးမလား？",
+        "answer": "1 နှစ်ထက်ကြာ ထွက်ခွာပါက 永住権 ဆုံးရှုံးနိုင်သည်။"
+      },
+      {
+        "question": "永住者でも Residence Card သက်တမ်းတိုး လိုအပ်ပါသလား？",
+        "answer": "Residence Card ကို 7 နှစ်တိုင်း သက်တမ်းတိုးရမည်။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留カード更新申請書",
+      "パスポート",
+      "在留カード",
+      "住民票"
+    ],
+    "requiredDocsRenewalEn": [
+      "Residence card renewal application",
+      "Passport",
+      "Residence Card",
+      "Residence certificate"
+    ],
+    "requiredDocsRenewalMy": [
+      "Residence Card သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "နေထိုင်သူစာရင်း"
+    ],
+    "requiredDocsChangeJa": [],
+    "requiredDocsChangeEn": [],
+    "requiredDocsChangeMy": []
+  },
+  {
+    "id": "teijusha",
+    "nameJa": "定住者",
+    "nameEn": "Long-Term Resident",
+    "nameMy": "Teijusha",
+    "category": "status",
+    "canWork": true,
+    "workNoteJa": "就労の制限なし",
+    "workNoteEn": "No work restrictions",
+    "workNoteMy": "အလုပ်လုပ်ခွင့် ကန့်သတ်ချက်မရှိ",
+    "canSideJob": "allowed",
+    "durationOptions": [
+      "1年",
+      "3年",
+      "5年"
+    ],
+    "faqsJa": [
+      {
+        "question": "定住者と永住者の違いは？",
+        "answer": "定住者は在留期間の更新が必要、永住者は在留期間の制限がありません。"
+      },
+      {
+        "question": "在留期間更新は必要ですか？",
+        "answer": "はい。在留期間満了前に更新許可の申請が必要です。"
+      },
+      {
+        "question": "定住者から永住者への変更は可能ですか？",
+        "answer": "定住者から永住者への変更申請は可能です。所定の要件を満たす必要があります。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What is the difference between long-term resident and permanent resident?",
+        "answer": "Long-term residents must renew their period of stay; permanent residents have no time limit."
+      },
+      {
+        "question": "Do I need to renew my period of stay?",
+        "answer": "Yes. You must apply for renewal before your period of stay expires."
+      },
+      {
+        "question": "Can I change from long-term resident to permanent resident?",
+        "answer": "You can apply to change from long-term resident to permanent resident if you meet requirements."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "Teijusha နဲ့ Eijusha ရဲ့ ကွာခြားချက်？",
+        "answer": "Teijusha သည် သက်တမ်းတိုး လိုအပ်、Eijusha သည် သက်တမ်းကန့်သတ်ချက် မရှိ။"
+      },
+      {
+        "question": "နေထိုင်ခွင့်သက်တမ်းတိုး လိုအပ်ပါသလား？",
+        "answer": "နေထိုင်ခွင့်သက်တမ်းကုန်မီ သက်တမ်းတိုးလျှောက်ရမည်။"
+      },
+      {
+        "question": "Teijusha မှ Eijusha သို့ ပြောင်းလို့ရမလား？",
+        "answer": "Teijusha မှ Eijusha သို့ ပြောင်းလျှောက်လို့ရသည်။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "在留カード",
+      "住民票",
+      "活動内容を証明する書類"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Residence Card",
+      "Residence certificate",
+      "Documents proving activities"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "နေထိုင်သူစာရင်း",
+      "လုပ်ဆောင်ချက် 증명စာရွက်စာတမ်းများ"
+    ],
+    "requiredDocsChangeJa": [
+      "在留資格変更許可申請書",
+      "パスポート",
+      "在留カード",
+      "永住許可申請理由書"
+    ],
+    "requiredDocsChangeEn": [
+      "Application for Change of Status of Residence",
+      "Passport",
+      "Residence Card",
+      "Statement of reasons for permanent residency"
+    ],
+    "requiredDocsChangeMy": [
+      "နေထိုင်ခွင့်အခြေအနေ ပြောင်းလဲလျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "永住許可 လျှောက်လွှာ အကြောင်းပြချက်"
+    ]
+  },
+  {
+    "id": "nihonjin_haigusha",
+    "nameJa": "日本人の配偶者等",
+    "nameEn": "Spouse or Child of Japanese National",
+    "nameMy": "Nihonjin no Haigusha",
+    "category": "status",
+    "canWork": true,
+    "workNoteJa": "就労の制限なし",
+    "workNoteEn": "No work restrictions",
+    "workNoteMy": "အလုပ်လုပ်ခွင့် ကန့်သတ်ချက်မရှိ",
+    "canSideJob": "allowed",
+    "durationOptions": [
+      "1年",
+      "3年",
+      "5年"
+    ],
+    "faqsJa": [
+      {
+        "question": "離婚した場合の在留資格はどうなりますか？",
+        "answer": "離婚後も一定の要件（日本に実際に居住していること等）を満たせば在留資格の更新が可能な場合があります。"
+      },
+      {
+        "question": "永住者への変更申請は可能ですか？",
+        "answer": "はい。所定の在留年数や要件を満たせば永住許可の申請が可能です。"
+      },
+      {
+        "question": "配偶者の収入証明は必要ですか？",
+        "answer": "更新時に配偶者の収入証明や住民票等が求められる場合があります。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What happens to my visa status after divorce?",
+        "answer": "After divorce, you may renew if you meet requirements such as actually residing in Japan."
+      },
+      {
+        "question": "Can I apply to become a permanent resident?",
+        "answer": "Yes. You can apply for permanent residency if you meet the required years and conditions."
+      },
+      {
+        "question": "Do I need proof of my spouse's income?",
+        "answer": "Proof of spouse's income and residence certificate may be required during renewal."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "ကွာရှင်းပါက ဗီဇာအခြေအနေ ဘာဖြစ်မလဲ？",
+        "answer": "ကွာရှင်းပြီးနောက် 조건များနှင့် နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လို့ရနိုင်သည်။"
+      },
+      {
+        "question": "永住者 သို့ လျှောက်လို့ရမလား？",
+        "answer": "永住者 သို့ လျှောက်လို့ရသည်။"
+      },
+      {
+        "question": "配偶者၏ ဝင်ငွေသက်သေခံ လိုအပ်ပါသလား？",
+        "answer": "配偶者၏ ဝင်ငွေသက်သေခံ လိုအပ်နိုင်သည်။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "在留カード",
+      "住民票",
+      "配偶者の戸籍謄本"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Residence Card",
+      "Residence certificate",
+      "Spouse's family register"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "နေထိုင်သူစာရင်း",
+      "配偶者၏ မှတ်ပုံတင်မှတ်တမ်း"
+    ],
+    "requiredDocsChangeJa": [
+      "在留資格変更許可申請書",
+      "パスポート",
+      "在留カード",
+      "永住許可申請理由書"
+    ],
+    "requiredDocsChangeEn": [
+      "Application for Change of Status of Residence",
+      "Passport",
+      "Residence Card",
+      "Statement of reasons for permanent residency"
+    ],
+    "requiredDocsChangeMy": [
+      "နေထိုင်ခွင့်အခြေအနေ ပြောင်းလဲလျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "永住許可 လျှောက်လွှာ အကြောင်းပြချက်"
+    ]
+  },
+  {
+    "id": "tokutei_katsudo",
+    "nameJa": "特定活動",
+    "nameEn": "Designated Activities",
+    "nameMy": "Tokutei Katsudo",
+    "category": "activity",
+    "canWork": true,
+    "workNoteJa": "入管が指定した活動内容の範囲内での就労",
+    "workNoteEn": "Work is permitted within activities designated by immigration",
+    "workNoteMy": "ရွှေ့ပြောင်းရေးက သတ်မှတ်ထားသော လုပ်ဆောင်ချက်များအတွင်း အလုပ်လုပ်ခွင့်ရှိ",
+    "canSideJob": "permission_required",
+    "durationOptions": [
+      "6ヶ月",
+      "1年",
+      "3年"
+    ],
+    "faqsJa": [
+      {
+        "question": "特定活動にはどんな種類がありますか？",
+        "answer": "就労系（ワーキングホリデー、求職活動等）、家事支援、日系四世等、多様な種類があります。"
+      },
+      {
+        "question": "就労可能な特定活動の条件は？",
+        "answer": "入管が指定した活動内容の範囲内でのみ就労が認められます。指定書を確認してください。"
+      },
+      {
+        "question": "他の在留資格への変更は可能ですか？",
+        "answer": "はい。就労ビザ等への変更申請が可能です。所定の書類が必要です。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What types of designated activities exist?",
+        "answer": "Types include working holiday, job hunting, domestic helper, fourth-generation Japanese, and more."
+      },
+      {
+        "question": "What are the conditions for work-permitted designated activities?",
+        "answer": "Work is only permitted within activities designated by immigration. Check your designation letter."
+      },
+      {
+        "question": "Can I change to another visa status?",
+        "answer": "Yes. You can apply to change to a work visa or other status with required documents."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "Tokutei Katsudo မှာ ဘယ်လိုအမျိုးအစားများ ရှိလဲ？",
+        "answer": "Working Holiday、အလုပ်ရှာခြင်း、家事支援等 အမျိုးမျိုးရှိသည်။"
+      },
+      {
+        "question": "အလုပ်လုပ်ခွင့်ရှိ Tokutei Katsudo ၏ လိုအပ်ချက်များ？",
+        "answer": "ရွှေ့ပြောင်းရေးသတ်မှတ်ထားသော လုပ်ဆောင်ချက်များအတွင်းသာ အလုပ်လုပ်ခွင့်ရှိသည်။"
+      },
+      {
+        "question": "အခြားဗီဇာအခြေအနေသို့ ပြောင်းလို့ရမလား？",
+        "answer": "အခြားဗီဇာအခြေအနေသို့ ပြောင်းလျှောက်လို့ရသည်။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "在留カード",
+      "活動内容を証明する書類",
+      "在留資格指定書"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Residence Card",
+      "Documents proving activities",
+      "Designated activities certificate"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "လုပ်ဆောင်ချက် 증명စာရွက်စာတမ်းများ",
+      "Tokutei Katsudo သတ်မှတ်လက်မှတ်"
+    ],
+    "requiredDocsChangeJa": [
+      "在留資格変更許可申請書",
+      "パスポート",
+      "在留カード",
+      "変更理由書"
+    ],
+    "requiredDocsChangeEn": [
+      "Application for Change of Status of Residence",
+      "Passport",
+      "Residence Card",
+      "Statement of reasons for change"
+    ],
+    "requiredDocsChangeMy": [
+      "နေထိုင်ခွင့်အခြေအနေ ပြောင်းလဲလျှောက်လွှာ",
+      "Passport",
+      "Residence Card",
+      "ပြောင်းလဲရခြင်း အကြောင်းပြချက်"
+    ]
+  },
+  {
+    "id": "tanki_taizai",
+    "nameJa": "短期滞在",
+    "nameEn": "Temporary Visitor",
+    "nameMy": "Tanki Taizai",
+    "category": "activity",
+    "canWork": false,
+    "workNoteJa": "就労・収入を伴う活動は一切不可",
+    "workNoteEn": "No work or income-generating activities are permitted",
+    "workNoteMy": "အလုပ်လုပ်ခွင့် သို့မဟုတ် ဝင်ငွေရရှိသော လုပ်ဆောင်ချက်များ လုံးဝ မပြုလုပ်ရ",
+    "canSideJob": "not_allowed",
+    "durationOptions": [
+      "15日",
+      "30日",
+      "90日"
+    ],
+    "faqsJa": [
+      {
+        "question": "短期滞在から就労ビザに変更できますか？",
+        "answer": "原則として短期滞在から就労ビザへの直接変更は認められません。一度出国し再入国する必要があります。"
+      },
+      {
+        "question": "ビザ免除国からの入国でも短期滞在ですか？",
+        "answer": "はい。ビザ免除で入国した場合も在留資格は「短期滞在」として扱われます。"
+      },
+      {
+        "question": "短期滞在中に資格外活動許可は取得できますか？",
+        "answer": "短期滞在では資格外活動許可は取得できません。就労は一切認められません。"
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Can I change from temporary visitor to a work visa?",
+        "answer": "Direct change from temporary visitor to work visa is generally not allowed. You must leave and re-enter."
+      },
+      {
+        "question": "Does visa-free entry count as temporary visitor status?",
+        "answer": "Yes. Visa-free entry is still treated as temporary visitor status."
+      },
+      {
+        "question": "Can I get permission to work on a temporary visitor visa?",
+        "answer": "Permission for activities outside visa scope is not available. No work is permitted at all."
+      }
+    ],
+    "faqsMy": [
+      {
+        "question": "Tanki Taizai မှ အလုပ်ဗီဇာသို့ ပြောင်းလို့ရမလား？",
+        "answer": "Tanki Taizai မှ တိုက်ရိုက် အလုပ်ဗီဇာသို့ ပြောင်းခြင်း မပြုလုပ်ရ။ ပြန်ထွက်ပြီး ပြန်ဝင်ရမည်။"
+      },
+      {
+        "question": "Visa-free ဝင်ရောက်မှုသည် Tanki Taizai ဖြစ်ပါသလား？",
+        "answer": "Visa-free ဝင်ရောက်မှုသည် Tanki Taizai အဖြစ် သတ်မှတ်သည်။"
+      },
+      {
+        "question": "Tanki Taizai 中 အလုပ်လုပ်ခွင့် ရယူလို့ရမလား？",
+        "answer": "Tanki Taizai တွင် အလုပ်လုပ်ခွင့် လုံးဝ မရနိုင်ပါ။"
+      }
+    ],
+    "requiredDocsRenewalJa": [
+      "在留期間更新許可申請書",
+      "パスポート",
+      "更新理由書",
+      "身元保証書"
+    ],
+    "requiredDocsRenewalEn": [
+      "Application for Extension of Period of Stay",
+      "Passport",
+      "Statement of reasons for extension",
+      "Letter of guarantee"
+    ],
+    "requiredDocsRenewalMy": [
+      "နေထိုင်ခွင့်သက်တမ်းတိုး လျှောက်လွှာ",
+      "Passport",
+      "သက်တမ်းတိုး အကြောင်းပြချက်",
+      "အ garantie စာ"
+    ],
+    "requiredDocsChangeJa": [
+      "在留資格変更許可申請書",
+      "パスポート",
+      "変更理由書",
+      "身元保証書"
+    ],
+    "requiredDocsChangeEn": [
+      "Application for Change of Status of Residence",
+      "Passport",
+      "Statement of reasons for change",
+      "Letter of guarantee"
+    ],
+    "requiredDocsChangeMy": [
+      "နေထိုင်ခွင့်အခြေအနေ ပြောင်းလဲလျှောက်လွှာ",
+      "Passport",
+      "ပြောင်းလဲရခြင်း အကြောင်းပြချက်",
+      "အ garantie စာ"
+    ]
+  }
+]

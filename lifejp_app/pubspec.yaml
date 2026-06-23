@@ -43,6 +43,15 @@ dependencies:
   # 地図（病院検索用）
   google_maps_flutter: ^2.9.0
 
+  # 位置情報の取得
+  geolocator: ^11.0.0
+
+  # URLランチャー（電話・マップアプリを開く）
+  url_launcher: ^6.2.0
+
+  # キャッシュ保存（為替レートの1日キャッシュに使用）
+  shared_preferences: ^2.2.0
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -54,3 +63,4 @@ flutter:
 
   assets:
     - .env
+    - assets/data/visa_types.json
